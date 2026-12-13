@@ -109,6 +109,23 @@
       "entry_policy": "Build a separate candidate from the exact beta.3 EXE."
     },
     {
+      "module": "rkey_wuhou_hitbox_v3",
+      "path": "补丁工作仓库/脚本/rkey_wuhou_hitbox_v3.py",
+      "sha256": "5973bf8f1e84598959a8430f930a5b10e3de59b2c974af020de85627d996b0c9",
+      "imports": [
+        "flash_v4",
+        "gu_batch_v6"
+      ],
+      "entry_policy": "Build from exact beta.4 EXE via --base and --out."
+    },
+    {
+      "module": "coop_repeat_clean_c",
+      "path": "补丁工作仓库/脚本/coop_repeat_clean.c",
+      "sha256": "92cfaa090859e339c70794139817fa4336b7957004996579a74f24ed0a411264",
+      "imports": [],
+      "entry_policy": "C helper compiled by rkey_wuhou_hitbox_v3."
+    },
+    {
       "module": "build_luocha_boundary_routes_v1",
       "path": "补丁工作仓库/脚本/build_luocha_boundary_routes_v1.py",
       "sha256": "8101761b356691042f6d77b372e7efacf9db79b8854171d9ac65bc2fa24f7061",

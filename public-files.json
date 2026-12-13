@@ -1,5 +1,5 @@
 {
-  "version": "v0.3.4-beta.4",
+  "version": "v0.3.4-beta.5",
   "files": [
     {
       "path": ".agents/skills/newpal-release/SKILL.md",
@@ -43,8 +43,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 5637,
-      "sha256": "fe1f77ce6486902331bb65f4d79790f813926d998a524483301e415cb5f7620f"
+      "bytes": 6342,
+      "sha256": "afe57a16d65b042d04a5f13cd934e53d346e1e524f25146b86bdb5173eee11fd"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -58,8 +58,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10881,
-      "sha256": "ad853adaa35813674cbb09b031bc73177c3e58ffed47ad0f8142223013b2cf4e"
+      "bytes": 11210,
+      "sha256": "0e424f4d4f943486da919f22407bcb1125a63eb8e5620119a2f2af46dccbb983"
     },
     {
       "path": "Resource/np_gu_menu_2_add_v2.png",
@@ -708,8 +708,8 @@
     },
     {
       "path": "baseline.json",
-      "bytes": 21275,
-      "sha256": "bb48df89045b1102e65c97516b164d318fa51ea54159b89834e84d98443bf14f"
+      "bytes": 21283,
+      "sha256": "6669f748bf1f8e228ea514a842b7cd3dc5532f62594cd64f7a0fccc7ce742543"
     },
     {
       "path": "docs/asset-provenance.json",
@@ -758,8 +758,8 @@
     },
     {
       "path": "docs/source-modules.json",
-      "bytes": 31126,
-      "sha256": "b8109dbfc47d75cafc99edac952d78281f8e6fe3b923ba85af0d573569aba83e"
+      "bytes": 31761,
+      "sha256": "24713f899561c763fadbcc484defe3ef3fbc77d74e44808a5241574d3f58f059"
     },
     {
       "path": "docs/人工参与制图流程.md",
@@ -778,13 +778,13 @@
     },
     {
       "path": "docs/功能与状态.md",
-      "bytes": 7574,
-      "sha256": "ecd740c85dd053eed18be0cb18394dd10e1d5f1f6a963ea15ab8dec817f98f16"
+      "bytes": 8279,
+      "sha256": "ddd094e20acec64ea28708d23cd199676a77cc3021e0c73464a9a6da05e35091"
     },
     {
       "path": "docs/协作包使用.md",
       "bytes": 1204,
-      "sha256": "09142a4f8a6cb14069567d6bf17dd546b039e5a2232254ca1c04b56794827469"
+      "sha256": "ae4b2c88e6a3d6a543daa3776c6dcdb4ad4b78b633f1e5d70d05ee8fcbd2052c"
     },
     {
       "path": "docs/发布检查.md",
@@ -818,8 +818,8 @@
     },
     {
       "path": "docs/当前状态.json",
-      "bytes": 1639,
-      "sha256": "c4c8b0534840004bfb13a02a5be333f9f4ff63692b71feac3d88fe8f303954dd"
+      "bytes": 2104,
+      "sha256": "7db4dbc7c4b4e22d3984314a7e60697e2d5b3d7f2f823c3810fe12874118d95e"
     },
     {
       "path": "docs/本轮工作记录.md",
@@ -839,7 +839,7 @@
     {
       "path": "docs/玩家常见问题.md",
       "bytes": 4142,
-      "sha256": "2acda9ca9f4be07f8082384c78e31fe58f821fd0d038a880f08abe20e7d8bd0a"
+      "sha256": "c8351b6bfb534b8d17612885c8bba92a8d52384a847977d89354100a9b49b000"
     },
     {
       "path": "docs/知识与模块索引.md",
@@ -858,8 +858,8 @@
     },
     {
       "path": "patch/latest.json.gz",
-      "bytes": 409311,
-      "sha256": "768e9b7e6ea52853b21d3cd30da6577b6d109b6510549c0da3968c555f589bb4"
+      "bytes": 410501,
+      "sha256": "fae9ce5e4e541bc64e30837d2bfb26d64f59331357d6001ebc68a15b4111a070"
     },
     {
       "path": "patch/v0.3.0-baseline.json.gz",
@@ -1392,6 +1392,11 @@
       "sha256": "520155894e21bb46a6cd561dbf0adb6ba817327f9bf50ff435bae44705b5eb16"
     },
     {
+      "path": "补丁工作仓库/脚本/coop_repeat_clean.c",
+      "bytes": 3348,
+      "sha256": "92cfaa090859e339c70794139817fa4336b7957004996579a74f24ed0a411264"
+    },
+    {
       "path": "补丁工作仓库/脚本/coop_scaling_v1.py",
       "bytes": 6130,
       "sha256": "d4fa69d86a8e4aec41de38613ae580433c41772e0fc369bc2c629e3bd6acfc45"
@@ -1625,6 +1630,11 @@
       "path": "补丁工作仓库/脚本/research_group_death_v1.py",
       "bytes": 11479,
       "sha256": "6b6177a1ebd32849a5063bf71c7adeb0133e1ec55e70ddefff3d800367836e14"
+    },
+    {
+      "path": "补丁工作仓库/脚本/rkey_wuhou_hitbox_v3.py",
+      "bytes": 7295,
+      "sha256": "5973bf8f1e84598959a8430f930a5b10e3de59b2c974af020de85627d996b0c9"
     },
     {
       "path": "补丁工作仓库/脚本/settings_toggle_v1.py",
