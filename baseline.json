@@ -1,10 +1,10 @@
 {
-  "version": "v0.3.3",
+  "version": "v0.3.4-beta.5",
   "original_sha256": "1301e72bf46008eb74a0f49ab81d9894ab92d037d63c63d86c906aa067c961dc",
-  "target_sha1": "c0b02fa6d827529212224384a2e43bbc5baed562",
-  "target_sha256": "294d829ab8edd4a6557f918ba15d553bab74097bca921624baaa5788da996fba",
-  "target_size": 16434176,
-  "delta_sha256": "eb26218bee938abaa2cde906f6cce461a30a1d8d8fd473f2a3b5bb1ef4a32388",
+  "target_sha1": "1e9fddc64009fce10c75842fa8b800e0528b4d49",
+  "target_sha256": "a51269c11451e6a7f1f1053a2edaed8d2a836fdbe5a83223d6baca882c39b847",
+  "target_size": 16495616,
+  "delta_sha256": "fae9ce5e4e541bc64e30837d2bfb26d64f59331357d6001ebc68a15b4111a070",
   "resources": [
     {
       "path": "Resource/np_gu_menu_2_add_v2.png",
@@ -632,5 +632,5 @@
       "bytes": 479201
     }
   ],
-  "gameplay_status": "维护者已确认鼠标修复。额外回复、合体伤害、追击分类和巡逻重试仍待专项实机。"
+  "gameplay_status": "7 项 Unicorn 原生仿真对照通过（基于干净 v0.3.4-beta.4 单步重建）。实机待验证。"
 }
