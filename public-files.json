@@ -1,5 +1,5 @@
 {
-  "version": "v0.3.4-beta.5",
+  "version": "v0.4.0",
   "files": [
     {
       "path": ".agents/skills/newpal-release/SKILL.md",
@@ -43,8 +43,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 6342,
-      "sha256": "afe57a16d65b042d04a5f13cd934e53d346e1e524f25146b86bdb5173eee11fd"
+      "bytes": 8054,
+      "sha256": "c3ca7a5a2df41d8beb71a96762be87dfe54f0569180920faeaa983266414d001"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -58,8 +58,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 11210,
-      "sha256": "0e424f4d4f943486da919f22407bcb1125a63eb8e5620119a2f2af46dccbb983"
+      "bytes": 12675,
+      "sha256": "900a09bb154d7c5ad48b18d97dd75c5c3d472118e376cd84b7d0963372c82ee1"
     },
     {
       "path": "Resource/np_gu_menu_2_add_v2.png",
@@ -617,6 +617,51 @@
       "sha256": "90f78c1208d2ccf28541eb73a72d3f43da0b78586c8613f1502fec03c44ce707"
     },
     {
+      "path": "Resource/np_opt5_off_n.png",
+      "bytes": 676,
+      "sha256": "0abe1229e7065fb98e6a3925943ad0e1122e069bf3e1a365aa0c15ea7656eb05"
+    },
+    {
+      "path": "Resource/np_opt5_off_s.png",
+      "bytes": 1599,
+      "sha256": "a97c20afbc2ee9045e89b3165bd6a893acbfb16b67167d28f5300b6b50c8f26f"
+    },
+    {
+      "path": "Resource/np_opt5_on_n.png",
+      "bytes": 646,
+      "sha256": "9748ce39d3f39adfc0c0157e036ee0beca7fe879b5acdbddb64fa2d5bb3581e9"
+    },
+    {
+      "path": "Resource/np_opt5_on_s.png",
+      "bytes": 1522,
+      "sha256": "e6a64681bf923c9f0ecacad2908c0298cf690c60c67492f6fb51fd850a26db5a"
+    },
+    {
+      "path": "Resource/np_opt5_row_0.png",
+      "bytes": 89095,
+      "sha256": "a3af196959f4b2bfd6155889935c71f7ac5e513f923d80e5ad5a403f0a2f086c"
+    },
+    {
+      "path": "Resource/np_opt5_row_1.png",
+      "bytes": 89230,
+      "sha256": "9243faad1cc300a55fee56530d6f04d0c750b0d3f678f65868d315ceefa80a29"
+    },
+    {
+      "path": "Resource/np_opt5_row_2.png",
+      "bytes": 89220,
+      "sha256": "e9c104e200f3e8d86f35da239f5b6b3e1cc18c4d99bef2130a11b4d54828a736"
+    },
+    {
+      "path": "Resource/np_opt5_row_3.png",
+      "bytes": 89594,
+      "sha256": "0a541e9a5b2caf36a3856ee9c5bcc06fa8133c2e94c091234fa8cdfffd0a0fa1"
+    },
+    {
+      "path": "Resource/np_opt5_row_4.png",
+      "bytes": 88279,
+      "sha256": "61f4398860fff635636e9901f9d5bec76b925a5e69826d86ef295d2947f2b337"
+    },
+    {
       "path": "Resource/np_option_off_0.png",
       "bytes": 79423,
       "sha256": "7cfd83940759fa315e066fb1949c843c0bb23e8e1629ab35d914c8fbdfdd6c7d"
@@ -708,8 +753,8 @@
     },
     {
       "path": "baseline.json",
-      "bytes": 21283,
-      "sha256": "6669f748bf1f8e228ea514a842b7cd3dc5532f62594cd64f7a0fccc7ce742543"
+      "bytes": 22850,
+      "sha256": "442f3c5f5bcdc9c6257944994bf2d58bc6a2975b71b3b68a579dbe888b53b824"
     },
     {
       "path": "docs/asset-provenance.json",
@@ -758,8 +803,8 @@
     },
     {
       "path": "docs/source-modules.json",
-      "bytes": 31761,
-      "sha256": "24713f899561c763fadbcc484defe3ef3fbc77d74e44808a5241574d3f58f059"
+      "bytes": 33233,
+      "sha256": "5e4a6e007212a25886b6d995819e218bd9cd239b12ee931badd4ee548d0818d2"
     },
     {
       "path": "docs/人工参与制图流程.md",
@@ -778,13 +823,13 @@
     },
     {
       "path": "docs/功能与状态.md",
-      "bytes": 8279,
-      "sha256": "ddd094e20acec64ea28708d23cd199676a77cc3021e0c73464a9a6da05e35091"
+      "bytes": 9587,
+      "sha256": "208598b5a94d19726c3613c46b53f2da971f512f05c47331c71e7c6b605d4a36"
     },
     {
       "path": "docs/协作包使用.md",
-      "bytes": 1204,
-      "sha256": "ae4b2c88e6a3d6a543daa3776c6dcdb4ad4b78b633f1e5d70d05ee8fcbd2052c"
+      "bytes": 1149,
+      "sha256": "67ced40c49c0eaf6575a279047d6608738ec85a22594b66c64c8aad975037e98"
     },
     {
       "path": "docs/发布检查.md",
@@ -803,8 +848,8 @@
     },
     {
       "path": "docs/安装与还原.md",
-      "bytes": 1413,
-      "sha256": "043030e5b0b7ed9ff908a744b9e6b8a91e2ecde6b466dbd313ff481a66da7fc6"
+      "bytes": 1581,
+      "sha256": "517d4ba4160378cf64bf5cd3ca338a830b1690f30ee23d125d609f0d2009fdfa"
     },
     {
       "path": "docs/工具说明.md",
@@ -818,8 +863,8 @@
     },
     {
       "path": "docs/当前状态.json",
-      "bytes": 2104,
-      "sha256": "7db4dbc7c4b4e22d3984314a7e60697e2d5b3d7f2f823c3810fe12874118d95e"
+      "bytes": 2171,
+      "sha256": "702f9256dfeed4644435be401a41a29333a43c19712b3fce79e0dcbdc9b87ea4"
     },
     {
       "path": "docs/本轮工作记录.md",
@@ -829,7 +874,7 @@
     {
       "path": "docs/构建与验证.md",
       "bytes": 4036,
-      "sha256": "5d7a259226e67ca4c22217017a841f9080486802eb07b299517faf74c9ef19d5"
+      "sha256": "f85f79a6f18330c5d50042742f8f985f53a1618e5528bbc67179e6824eb7373a"
     },
     {
       "path": "docs/炼蛊与战后机制.md",
@@ -838,8 +883,8 @@
     },
     {
       "path": "docs/玩家常见问题.md",
-      "bytes": 4142,
-      "sha256": "c8351b6bfb534b8d17612885c8bba92a8d52384a847977d89354100a9b49b000"
+      "bytes": 4734,
+      "sha256": "718fafb111c6e1050519109d7485e997cfdb1c56f8af73fcdcc19e419b05c76d"
     },
     {
       "path": "docs/知识与模块索引.md",
@@ -858,8 +903,8 @@
     },
     {
       "path": "patch/latest.json.gz",
-      "bytes": 410501,
-      "sha256": "fae9ce5e4e541bc64e30837d2bfb26d64f59331357d6001ebc68a15b4111a070"
+      "bytes": 436395,
+      "sha256": "d5c19f39ecfd8ea45897c1acf7868f02d3cce2b157428aa68db5e9c7475bed07"
     },
     {
       "path": "patch/v0.3.0-baseline.json.gz",
@@ -1462,6 +1507,21 @@
       "sha256": "ecd1e047f7f19c9ddadc73e03cb09b85f965dc1cd3fb4bddde9635d1eb9b7ad3"
     },
     {
+      "path": "补丁工作仓库/脚本/gpu_compositor_shaders_v1.h",
+      "bytes": 140017,
+      "sha256": "a9ed167cdc0de2d8288942081b0f4d879d2eb4e90be52cdf9e5a253b805f71d0"
+    },
+    {
+      "path": "补丁工作仓库/脚本/gpu_compositor_v1.c",
+      "bytes": 88898,
+      "sha256": "9c4cc7618a35686ed208c859aa1a0bbfff2eef243154e94c7e6061ff177aac0a"
+    },
+    {
+      "path": "补丁工作仓库/脚本/gpu_compositor_v1.py",
+      "bytes": 5573,
+      "sha256": "7d010cfc0b30145dbd58345243a692c42f05759c8536bb71a38b43a81da0d208"
+    },
+    {
       "path": "补丁工作仓库/脚本/group_death_v1.py",
       "bytes": 10806,
       "sha256": "506cd0222f60fa454a13a654d52261033a8dd35102af0a2521f0f103a8a53b80"
@@ -1680,6 +1740,11 @@
       "path": "补丁工作仓库/脚本/verify_four_features_v9.py",
       "bytes": 3304,
       "sha256": "30464a11e1d8fc45e60dc5a4922fabfe72759c0403d7c9f99d5c85bf8b02b180"
+    },
+    {
+      "path": "补丁工作仓库/脚本/verify_gpu_compositor_v1.py",
+      "bytes": 99666,
+      "sha256": "2dc5ff22eccd3b697ae8147cd9be9b7692a2203aa03f7fa934c59f0f472e1b67"
     },
     {
       "path": "补丁工作仓库/脚本/verify_group_death_v1.py",

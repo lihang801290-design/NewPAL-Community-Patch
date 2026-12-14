@@ -843,6 +843,41 @@
         "struct"
       ],
       "entry_policy": "Current v0.3.2 library; call tools/build_release_additions_v032.py, not historical installers"
+    },
+    {
+      "module": "gpu_compositor_v1",
+      "path": "补丁工作仓库/脚本/gpu_compositor_v1.py",
+      "sha256": "16da67005f9f6f712c34c0edcedaa427492ac1b258826a2de0eb4827bdacfcfc",
+      "imports": [
+        "flash_v4",
+        "gu_batch_v6"
+      ],
+      "entry_policy": "Build onto clean rkey-wuhou-clean-v3 EXE baseline (a51269c1...)."
+    },
+    {
+      "module": "gpu_compositor_v1_c",
+      "path": "补丁工作仓库/脚本/gpu_compositor_v1.c",
+      "sha256": "99d8586ccd0e4e677f3535f225e1825dbbdbe6cec29c5b9ce9403f7a4c6919f0",
+      "imports": [],
+      "entry_policy": "D3D9 GPU 3-layer native sprite compositor, Super-xBR, 5-row menu, and shadow fixes; compiled by gpu_compositor_v1.py."
+    },
+    {
+      "module": "gpu_compositor_shaders_v1_h",
+      "path": "补丁工作仓库/脚本/gpu_compositor_shaders_v1.h",
+      "sha256": "654066744d77b6da48a15969c3c33dcd36b728bf57f81b3075874ea320b8f8f0",
+      "imports": [],
+      "entry_policy": "Pre-compiled ps_3_0 / vs_3_0 D3D9 shader bytecode header included by gpu_compositor_v1.c."
+    },
+    {
+      "module": "verify_gpu_compositor_v1",
+      "path": "补丁工作仓库/脚本/verify_gpu_compositor_v1.py",
+      "sha256": "d3abadbe6609ba3af72d6f1abb3e552c53b6561d23b1d66e0cc950fd43145afb",
+      "imports": [
+        "unicorn",
+        "flash_v4",
+        "gpu_compositor_v1"
+      ],
+      "entry_policy": "32 offline Unicorn x86 tests verifying gpu-compositor-v1 candidate EXE."
     }
   ],
   "external_import_names": [

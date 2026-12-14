@@ -1,10 +1,10 @@
 {
-  "version": "v0.3.4-beta.5",
+  "version": "v0.4.0",
   "original_sha256": "1301e72bf46008eb74a0f49ab81d9894ab92d037d63c63d86c906aa067c961dc",
-  "target_sha1": "1e9fddc64009fce10c75842fa8b800e0528b4d49",
-  "target_sha256": "a51269c11451e6a7f1f1053a2edaed8d2a836fdbe5a83223d6baca882c39b847",
-  "target_size": 16495616,
-  "delta_sha256": "fae9ce5e4e541bc64e30837d2bfb26d64f59331357d6001ebc68a15b4111a070",
+  "target_sha1": "2422d9362cd156588da783fb0e6340f4f66521fb",
+  "target_sha256": "9dddad249110fa26079059703bc1d1a26bb82bc75d9e93c7f23a2b76700e1727",
+  "target_size": 16548864,
+  "delta_sha256": "d5c19f39ecfd8ea45897c1acf7868f02d3cce2b157428aa68db5e9c7475bed07",
   "resources": [
     {
       "path": "Resource/np_gu_menu_2_add_v2.png",
@@ -630,7 +630,52 @@
       "path": "Resource/np_sp_road_817_v1.png",
       "sha256": "b148361cf87fdcc9570de471d892226c5b729570e2b546a6078134eaead8bfd0",
       "bytes": 479201
+    },
+    {
+      "path": "Resource/np_opt5_off_n.png",
+      "sha256": "0abe1229e7065fb98e6a3925943ad0e1122e069bf3e1a365aa0c15ea7656eb05",
+      "bytes": 676
+    },
+    {
+      "path": "Resource/np_opt5_off_s.png",
+      "sha256": "a97c20afbc2ee9045e89b3165bd6a893acbfb16b67167d28f5300b6b50c8f26f",
+      "bytes": 1599
+    },
+    {
+      "path": "Resource/np_opt5_on_n.png",
+      "sha256": "9748ce39d3f39adfc0c0157e036ee0beca7fe879b5acdbddb64fa2d5bb3581e9",
+      "bytes": 646
+    },
+    {
+      "path": "Resource/np_opt5_on_s.png",
+      "sha256": "e6a64681bf923c9f0ecacad2908c0298cf690c60c67492f6fb51fd850a26db5a",
+      "bytes": 1522
+    },
+    {
+      "path": "Resource/np_opt5_row_0.png",
+      "sha256": "a3af196959f4b2bfd6155889935c71f7ac5e513f923d80e5ad5a403f0a2f086c",
+      "bytes": 89095
+    },
+    {
+      "path": "Resource/np_opt5_row_1.png",
+      "sha256": "9243faad1cc300a55fee56530d6f04d0c750b0d3f678f65868d315ceefa80a29",
+      "bytes": 89230
+    },
+    {
+      "path": "Resource/np_opt5_row_2.png",
+      "sha256": "e9c104e200f3e8d86f35da239f5b6b3e1cc18c4d99bef2130a11b4d54828a736",
+      "bytes": 89220
+    },
+    {
+      "path": "Resource/np_opt5_row_3.png",
+      "sha256": "0a541e9a5b2caf36a3856ee9c5bcc06fa8133c2e94c091234fa8cdfffd0a0fa1",
+      "bytes": 89594
+    },
+    {
+      "path": "Resource/np_opt5_row_4.png",
+      "sha256": "61f4398860fff635636e9901f9d5bec76b925a5e69826d86ef295d2947f2b337",
+      "bytes": 88279
     }
   ],
-  "gameplay_status": "7 项 Unicorn 原生仿真对照通过（基于干净 v0.3.4-beta.4 单步重建）。实机待验证。"
+  "gameplay_status": "32 项 Unicorn x86 离线仿真全通过（verify_gpu_compositor_v1.py `all_pass=true`）；前期版本已获维护者多场景实机反馈，最终零自主回退合并版与全剧情/多硬件环境待进一步实机验证。"
 }
