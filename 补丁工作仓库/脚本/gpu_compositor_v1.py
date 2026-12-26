@@ -28,13 +28,18 @@ HOOKS = [
     (0x476540, bytes.fromhex("558bec83ec10"), lambda s, va: pe.branch(0xe9, va, s["HookDrawSprite"]) + b"\x90"),
     (0x47012f, bytes.fromhex("8b4d088b510c81e200010000"), lambda s, va: bytes.fromhex("8b4d08") + pe.branch(0xe8, va + 3, s["@HookShouldDrawActorShadow@4"]) + bytes.fromhex("85c09090")),
     (0x47017b, pe.branch(0xe8, 0x47017b, 0x4707f0), lambda s, va: pe.branch(0xe8, va, s["HookDrawActorShadow"])),
+    (0x4aa190, bytes.fromhex("558bec83ec14"), lambda s, va: pe.branch(0xe9, va, s["@HookDrawSurface@20"]) + b"\x90"),
     (0x474be6, pe.branch(0xe8, 0x474be6, 0x4740d0), lambda s, va: pe.branch(0xe8, va, s["HookPostMapEffect"])),
     (0x474bee, pe.branch(0xe8, 0x474bee, 0x470b30), lambda s, va: pe.branch(0xe8, va, s["HookPostMapParticles"])),
     (0x474c12, pe.branch(0xe8, 0x474c12, 0x46e770), lambda s, va: pe.branch(0xe8, va, s["HookPostMapBirds"])),
     (0x474c24, pe.branch(0xe8, 0x474c24, 0x46eb50), lambda s, va: pe.branch(0xe8, va, s["HookPostMapClouds"])),
+    (0x474c29, pe.branch(0xe8, 0x474c29, 0x4710e0), lambda s, va: pe.branch(0xe8, va, s["HookPostMapRipple"])),
     (0x474c41, pe.branch(0xe8, 0x474c41, 0x470900), lambda s, va: pe.branch(0xe8, va, s["HookPostMapLantern"])),
     (0x474c63, pe.branch(0xe8, 0x474c63, 0x4740d0), lambda s, va: pe.branch(0xe8, va, s["HookPostMapEffect"])),
     (0x474c8a, pe.branch(0xe8, 0x474c8a, 0x470fc0), lambda s, va: pe.branch(0xe8, va, s["HookApplyScreenTint"])),
+    (0x473cc6, pe.branch(0xe8, 0x473cc6, 0x467930), lambda s, va: pe.branch(0xe8, va, s["HookMainLoopOverlay"])),
+    (0x4af27c, pe.branch(0xe8, 0x4af27c, 0x5e4000), lambda s, va: pe.branch(0xe8, va, s["HookInputFrame"])),
+    (0x49dd52, pe.branch(0xe9, 0x49dd52, 0x5e38fe) + b"\x90\x90", lambda s, va: pe.branch(0xe9, va, s["HookMapTransitionExit"]) + b"\x90\x90"),
 ]
 
 
