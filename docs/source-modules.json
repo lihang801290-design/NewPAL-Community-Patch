@@ -906,6 +906,15 @@
       "sha256": "d97c60e29845f9e67b95a941ec23d9f1f7b06b2992692884964e336efc981ced",
       "imports": [],
       "entry_policy": "Single-byte .text patch at VA 0x004ea561 changing ACH_Shilipo_SwordGod trigger skill from 0x1907 to 0x1902."
+    },
+    {
+      "module": "build_lotus_water_hd",
+      "path": "补丁工作仓库/脚本/build_lotus_water_hd.py",
+      "sha256": "74e2d4f687f8dfc8dc68d85fa07fa45d0a7af18e36994aaedfc98aedc8fb49db",
+      "imports": [
+        "preview_map_visual_v4"
+      ],
+      "entry_policy": "True-HD 1280x960 water Lotus Pond asset builder (water base + center Guanyin + 6 diff-extracted dynamic Asura statues + 15 warm-halo links)."
     }
   ],
   "external_import_names": [

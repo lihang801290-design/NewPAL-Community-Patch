@@ -1,10 +1,10 @@
 {
-  "version": "v0.5.1",
+  "version": "v0.5.2",
   "files": [
     {
       "path": ".agents/skills/newpal-release/SKILL.md",
-      "bytes": 5318,
-      "sha256": "fab3d06d1a75e05f68a86a7d038eb361ffd319371ebcefdae0609ff487416941"
+      "bytes": 7960,
+      "sha256": "45a5e71d2abe96c3d19f665d2bb2509bbe2f7f1cbef99afac45bb80f02aa7915"
     },
     {
       "path": ".agents/skills/newpal-release/agents/openai.yaml",
@@ -43,8 +43,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 11568,
-      "sha256": "58fc73397dc6d6a1e4c0e1e5b59c327938dd07b52894b3542ed2b0dc76eb3892"
+      "bytes": 13043,
+      "sha256": "6c0ebde591c5c623725a050c324247eb2e0f8aaec330f49de7329f9348ae27ec"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -58,8 +58,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 22202,
-      "sha256": "c7f63d54c12ff9b9c33c357dd71f58a140805faa231df8c2867de0c5c6a126d2"
+      "bytes": 22301,
+      "sha256": "b230218e97651815a531f93aa992b2d0458d78eaabc00446cd31bfd8f31f4f07"
     },
     {
       "path": "Resource/np_gu_menu_2_add_v2.png",
@@ -948,78 +948,78 @@
     },
     {
       "path": "Resource/np_m2_hd_l_lotus_00.png",
-      "bytes": 7391,
-      "sha256": "30f8a30998c3cb8fedeac5fbfc30abb57439541fbb2b86a7f1cc73092dce506d"
+      "bytes": 10342,
+      "sha256": "4d40b307b303bb037268670f36095f31945b4dfa23b4474b2ce54805956286b7"
     },
     {
       "path": "Resource/np_m2_hd_l_lotus_01.png",
-      "bytes": 312,
-      "sha256": "46aa948f3c4b9f37ccc2a35bc4d76a3ff1ac2dfc84e07bca41fe2c1825e1684c"
+      "bytes": 471,
+      "sha256": "c00c7220ba1760dc5a5781747e3f32a9eb9c271eb92ae466d422c97fd828e5ea"
     },
     {
       "path": "Resource/np_m2_hd_l_lotus_02.png",
-      "bytes": 299,
-      "sha256": "b43bc4faabe7a57bd7ef500dfcd231b2078a9e71972c5522c75ff7e7555eee56"
+      "bytes": 405,
+      "sha256": "dea5449f02d52da28456d330fe270f38155cca2a08d52a68514b4abee60e4f8c"
     },
     {
       "path": "Resource/np_m2_hd_l_lotus_03.png",
-      "bytes": 1121,
-      "sha256": "576c3a499f50ff9a35843b0e5e89846530ab9edd559064b56291e424905cf884"
+      "bytes": 1476,
+      "sha256": "3126524a013c2fc1edb851402d28ede80773344ce62cc5c217400b1cf4b63dc8"
     },
     {
       "path": "Resource/np_m2_hd_l_lotus_04.png",
-      "bytes": 558,
-      "sha256": "db70b00598d3eaafd3ea8391bac4f23b566972bb644d524c17be74396bacc45c"
+      "bytes": 784,
+      "sha256": "2db65d1fb295b6b7f90d28cb9481debd7b0c3a59284e10dd68f6992d68ccbbd3"
     },
     {
       "path": "Resource/np_m2_hd_l_lotus_05.png",
-      "bytes": 648,
-      "sha256": "4498342fc52a3d9be3392059c23ebf22f1a679a51daeb18a36b68702fae01393"
+      "bytes": 957,
+      "sha256": "d5094566846b40c2b371488a10f60313a0e6afb5419efc4c394c1488d11ce80d"
     },
     {
       "path": "Resource/np_m2_hd_l_lotus_06.png",
-      "bytes": 1637,
-      "sha256": "fbe91059de67c23bdfa8b3e53152dec21c05376d04359bc72faade3af1ef87e2"
+      "bytes": 2251,
+      "sha256": "de74fe06801fb7c0c9105cdcdd5ad583d12542fac3b60b42a69745737fef238e"
     },
     {
       "path": "Resource/np_m2_hd_l_lotus_07.png",
-      "bytes": 712,
-      "sha256": "1c2bf03145b5f88816d8d1985936e1ae4a5d10be82e2bedc0488931becccbc5f"
+      "bytes": 994,
+      "sha256": "4009eeb692de32d2b0f7d21091c4a3d4cc49c37718549d8d4d440dd04bd012e2"
     },
     {
       "path": "Resource/np_m2_hd_l_lotus_08.png",
-      "bytes": 454,
-      "sha256": "88f8b165c96e61335935398850cc5ce27785908700e856c68b5ccd07ea74af8a"
+      "bytes": 746,
+      "sha256": "05f0688448298f9870f292c23ffc6e611c08c36a181316e55eced95162623011"
     },
     {
       "path": "Resource/np_m2_hd_l_lotus_09.png",
-      "bytes": 796,
-      "sha256": "f22ae32f1df76806b08407ab24dc43596e4af8a7a3d5896977e224494ebbd89e"
+      "bytes": 1135,
+      "sha256": "cadf37289b6020fe8502b16c5ffab21b0b25bb32e37f8a8e48b3172f33d047bd"
     },
     {
       "path": "Resource/np_m2_hd_l_lotus_10.png",
-      "bytes": 253,
-      "sha256": "ce2a01821750bed3f11e8966954bad6c6f82e992387ff5f6af71b04a233ce34a"
+      "bytes": 459,
+      "sha256": "fb1c15ca7661c5df62ddc720ae1a4e97c2c84c299aaeda6701e728d9e1c14bf3"
     },
     {
       "path": "Resource/np_m2_hd_l_lotus_11.png",
-      "bytes": 815,
-      "sha256": "d8b25307abb8c5f1b99d19ae35b760c004be65138a4c2e45b4b5dfd8a2a1c5ec"
+      "bytes": 1271,
+      "sha256": "513bdc96269162e146e979093a38fbd06e03bc0b4913b1ef676524966ceee2f8"
     },
     {
       "path": "Resource/np_m2_hd_l_lotus_12.png",
-      "bytes": 328,
-      "sha256": "b738de453701a3237be386ed2de335efc2fb4e48edd9400970246ae1787927f6"
+      "bytes": 510,
+      "sha256": "9ce661f000af76fe5320575e1ea4251343f5bf8ab653b7ed20ad40efb6ae0879"
     },
     {
       "path": "Resource/np_m2_hd_l_lotus_13.png",
-      "bytes": 3905,
-      "sha256": "44f3e04d19509b1662a91f82e1d945ac3363aa11fc33844b9ccae8f379b2e4ac"
+      "bytes": 4686,
+      "sha256": "c1ee90cd089039ac115036fd1f31106cf2cde8b477b0ae39cdbe6534a357d0b8"
     },
     {
       "path": "Resource/np_m2_hd_l_lotus_14.png",
-      "bytes": 2995,
-      "sha256": "324600bf3d4be509d69c709be9bf83bded65cf46e14cad1b5e5c2ef9d6db380c"
+      "bytes": 3803,
+      "sha256": "27c6d6b65afe883da1f222e4578871f631e2eeab294c51fbf26e2bcfe9cf9487"
     },
     {
       "path": "Resource/np_m2_hd_leg_10.png",
@@ -2068,8 +2068,8 @@
     },
     {
       "path": "Resource/np_m2_hd_r_lotus.png",
-      "bytes": 607972,
-      "sha256": "2080ab334505a75866c8f7ad41ead1f8bd34d6bbb6081a884058e117b78076f8"
+      "bytes": 1510842,
+      "sha256": "ca81e597c9c14ff8e16a1c1d8bc398ae01065290bdbd3354512e06202cb0af20"
     },
     {
       "path": "Resource/np_m2_hd_r_m07_r324.png",
@@ -2268,33 +2268,33 @@
     },
     {
       "path": "Resource/np_m2_hd_st_lotus_0.png",
-      "bytes": 4932,
-      "sha256": "a5c79f39bbaa718e1a70e343e934a82ab31a7c9127a87083afb26765872232f9"
+      "bytes": 13675,
+      "sha256": "f59c08659357c076ba42f1c6c1263c466da22dc241d3adebcff246a28f91beb2"
     },
     {
       "path": "Resource/np_m2_hd_st_lotus_1.png",
-      "bytes": 4932,
-      "sha256": "eba2cde7d5e580a2ecb49beadf8701a5642f8303b275f36c9287602819d174c5"
+      "bytes": 12435,
+      "sha256": "db3c872baaede7dab0c80bc45b5de5d2a5650819581dec07ea9af6684c47ad65"
     },
     {
       "path": "Resource/np_m2_hd_st_lotus_2.png",
-      "bytes": 4881,
-      "sha256": "c48981173b3232c8782e8e01109bfc2d0eea282c63915467c15d1ae53caab3fa"
+      "bytes": 15482,
+      "sha256": "83b4613a2f888b14d6e9bfe2de56e809f0a9a573cbbc90f27dd252981160b4b7"
     },
     {
       "path": "Resource/np_m2_hd_st_lotus_3.png",
-      "bytes": 4941,
-      "sha256": "639b05d24ef556bda8e25da902280e2514956b78b4e1bd4e2b489ee9f480e885"
+      "bytes": 15661,
+      "sha256": "8e55e0001cc0b4c75a6fb00a4bb420e9257b710a0c663a1c1fe6f013189c7a43"
     },
     {
       "path": "Resource/np_m2_hd_st_lotus_4.png",
-      "bytes": 4975,
-      "sha256": "808921a54005b9e906c5aae88a5e0e8dcf3a1a149135f4eaf03f3e5a723a6a77"
+      "bytes": 13763,
+      "sha256": "9a052743e812587151b4a6d51c40c42d1d05e184f5fd8069848b79f8c94ff402"
     },
     {
       "path": "Resource/np_m2_hd_st_lotus_5.png",
-      "bytes": 4913,
-      "sha256": "eae112bcb95ebe65782b92e8c0b3a4a2c221642b52e19f016df8d2b6a0367eda"
+      "bytes": 15681,
+      "sha256": "8af64b38e7895bbfe74502e0354cd8f55c6930a4f0e2f947bbb4b4a154937acd"
     },
     {
       "path": "Resource/np_m2_hd_st_pillar353.png",
@@ -2654,7 +2654,7 @@
     {
       "path": "Resource/np_maps_v2.bin",
       "bytes": 113912,
-      "sha256": "1baed27bf0e8dc45174e749e73094c3f0aeb1ddbb6f4ebac62a0dcca3257278b"
+      "sha256": "12b9497a3aa067c6d6ccb6c247b4149e2019ee3326f12bb2890c3b5fee304848"
     },
     {
       "path": "Resource/np_opt5_off_n.png",
@@ -2763,8 +2763,8 @@
     },
     {
       "path": "baseline.json",
-      "bytes": 89608,
-      "sha256": "6ae90f90b193e4881ebffb3263bc811657753e532ffc0ab618a0c019e1074b0b"
+      "bytes": 89754,
+      "sha256": "289de5e4679bd510e1e646b052e81b58ca0f232ab7170f2358bd04ba320675d2"
     },
     {
       "path": "docs/asset-provenance.json",
@@ -2813,8 +2813,8 @@
     },
     {
       "path": "docs/source-modules.json",
-      "bytes": 34823,
-      "sha256": "64a8d3c62b81738f2b35ac13e2d56b6147c97e4335771098b3bf991b966cf8ac"
+      "bytes": 35252,
+      "sha256": "0e63ba6d2595eb3b44b1f048b1fbbdfebc98e65e153fe32d667f34effb2a95c3"
     },
     {
       "path": "docs/人工参与制图流程.md",
@@ -2833,13 +2833,13 @@
     },
     {
       "path": "docs/功能与状态.md",
-      "bytes": 13193,
-      "sha256": "ae45a4cbaa25052d8b8e1fcb0f1bf128812e948aa3d2a5b205abf8840a2b418b"
+      "bytes": 14675,
+      "sha256": "b386afb49dc2ce6c17a11b13d24ca3165f2fdd2f762814490172f2982ad5a749"
     },
     {
       "path": "docs/协作包使用.md",
-      "bytes": 1259,
-      "sha256": "31c2f6cba77c2e516db7a9aba8744c67b918ddf39717f9a51017459a469c6165"
+      "bytes": 1404,
+      "sha256": "ce54115b13fc2c4af490bf4866b4681d455e75f6cf4b98b3a32a6be60000dd45"
     },
     {
       "path": "docs/发布检查.md",
@@ -2848,8 +2848,8 @@
     },
     {
       "path": "docs/发布维护流程.md",
-      "bytes": 3413,
-      "sha256": "802d5f985201288c723cbbdaee416f846eadb275153dbc801aca8a647b71443c"
+      "bytes": 6793,
+      "sha256": "411a38b687c9b7905fdc86471b36a0c0b50e3cf656214fc195b50bb2d4e60cef"
     },
     {
       "path": "docs/地图制作规范.md",
@@ -2873,8 +2873,8 @@
     },
     {
       "path": "docs/当前状态.json",
-      "bytes": 2070,
-      "sha256": "5a724d459d28beba03428ab67f87e3f3fedc1571788fcae970631340dfcfdff2"
+      "bytes": 2059,
+      "sha256": "82074fc863c9c5414e0e12e82b901ac46abee2f096bb5779c7f765e72dff400a"
     },
     {
       "path": "docs/本轮工作记录.md",
@@ -2894,7 +2894,7 @@
     {
       "path": "docs/玩家常见问题.md",
       "bytes": 4352,
-      "sha256": "1b606c536bd214a5cfb2606d5d0260a50d59a16baa0d2be06dba4be4cac05825"
+      "sha256": "9ae1ada3c4251a3c4bf1d4526736aade9323ca9c754c8ffd68635a075aaa5267"
     },
     {
       "path": "docs/知识与模块索引.md",
@@ -3395,6 +3395,11 @@
       "path": "补丁工作仓库/脚本/battle_music_menu_v1.py",
       "bytes": 2331,
       "sha256": "b240523ff0510b871431f0aefdf1d50d2302afdd348c15ef5d0f7c4d29a4c0b1"
+    },
+    {
+      "path": "补丁工作仓库/脚本/build_lotus_water_hd.py",
+      "bytes": 13952,
+      "sha256": "74e2d4f687f8dfc8dc68d85fa07fa45d0a7af18e36994aaedfc98aedc8fb49db"
     },
     {
       "path": "补丁工作仓库/脚本/build_luocha_boundary_routes_v1.py",
