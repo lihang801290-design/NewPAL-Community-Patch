@@ -40,6 +40,28 @@ HOOKS = [
     (0x473cc6, pe.branch(0xe8, 0x473cc6, 0x467930), lambda s, va: pe.branch(0xe8, va, s["HookMainLoopOverlay"])),
     (0x4af27c, pe.branch(0xe8, 0x4af27c, 0x5e4000), lambda s, va: pe.branch(0xe8, va, s["HookInputFrame"])),
     (0x49dd52, pe.branch(0xe9, 0x49dd52, 0x5e38fe) + b"\x90\x90", lambda s, va: pe.branch(0xe9, va, s["HookMapTransitionExit"]) + b"\x90\x90"),
+    (0x493abc, bytes.fromhex("8b0d34ce5300"), lambda s, va: pe.branch(0xe9, va, s["HookCursorDirArrow"]) + b"\x90"),
+    (0x46180b, pe.branch(0xe8, 0x46180b, 0x468460), lambda s, va: pe.branch(0xe8, va, s["HookLoadScreenCursorDraw"])),
+    (0x493c4d, pe.branch(0xe9, 0x493c4d, 0x5e4c00) + b"\x90" * 5, lambda s, va: pe.branch(0xe9, va, s["HookMouseWalkDir"]) + b"\x90" * 5),
+    # Bypass obsolete V1 map asset gate (np_map_luocha_v1.png / np_map_player_v1.png)
+    # so V2 map_runtime_v2 handles all asset checks cleanly even on clean installs.
+    (0x5ed12c, bytes.fromhex("813d14f05e0000000000"), lambda s, va: bytes.fromhex("b801000000c390909090")),
+    # Keep V2 HD map open across Alt+Tab / minimize / hide / focus-loss:
+    # redirect HIDDEN(2), MINIMIZED(7), FOCUS_LOST(13) from 0x5ed4de (ADDR_MAP_CLOSE)
+    # to 0x5ed4e3 (still clears all held/owned key flags). SDL_QUIT & CLOSE(14) still close.
+    (
+        0x5ed285,
+        bytes.fromhex("807e0c020f844f020000807e0c070f8445020000807e0c0d0f843b020000"),
+        lambda s, va: bytes.fromhex("807e0c020f8454020000807e0c070f844a020000807e0c0d0f8440020000"),
+    ),
+    # ACH_Shilipo_SwordGod: match 万剑诀 (0x1902) instead of 0x1907 (v0.5.0 parity)
+    (0x4ea55e, bytes.fromhex("817d0c07190000"), lambda s, va: bytes.fromhex("817d0c02190000")),
+    # Battle 3-layer capture boundary inside FUN_004e3370 (layers 0=BG, 1..4=actors/spells, 5..9+=HUD):
+    (
+        0x4e3560,
+        bytes.fromhex("837dfc0a0f8d1e040000"),
+        lambda s, va: pe.branch(0xe9, va, s["HookBattleLayerLoop"]) + b"\x90" * 5,
+    ),
 ]
 
 

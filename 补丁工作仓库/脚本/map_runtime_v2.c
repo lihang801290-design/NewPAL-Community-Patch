@@ -132,7 +132,7 @@ typedef struct {
     uint8_t  flag_expect;
     uint16_t native_w;
     uint16_t native_h;
-    uint16_t reserved0;
+    uint16_t num_y;          /* 0 = use numerator for Y; nonzero = separate Y numerator */
     int32_t  numerator;
     int32_t  tx;
     int32_t  ty;
@@ -625,10 +625,11 @@ static uint32_t v2_select(void) {
             px_hd = px * (int32_t)scale;
             py_hd = py * (int32_t)scale;
         } else {
+            uint32_t ny = sc->num_y ? (uint32_t)sc->num_y : (uint32_t)sc->numerator;
             px = (int32_t)((wx * (uint32_t)sc->numerator) / 1000u) + sc->tx;
-            py = (int32_t)((wy * (uint32_t)sc->numerator) / 1000u) + sc->ty;
+            py = (int32_t)((wy * ny) / 1000u) + sc->ty;
             px_hd = (int32_t)((wx * (uint32_t)sc->numerator * scale) / 1000u) + sc->tx * (int32_t)scale;
-            py_hd = (int32_t)((wy * (uint32_t)sc->numerator * scale) / 1000u) + sc->ty * (int32_t)scale;
+            py_hd = (int32_t)((wy * ny * scale) / 1000u) + sc->ty * (int32_t)scale;
         }
 
         g_cur_scene_idx = (int32_t)i;
@@ -860,7 +861,6 @@ static void v2_draw(void) {
     SceneEntry* cur_sc;
     uint32_t i;
     SdlSurface* player_surf;
-    int16_t p_half;
 
     if (!ensure_shared_surfaces() || !ensure_page_loaded(page_id)) {
         V2MapBridge.frame_active = 0u;
@@ -946,15 +946,20 @@ static void v2_draw(void) {
         }
     }
 
-    /* Layer 5: Shared HD Player Marker (sub-pixel HD coordinates!) */
-    if ((pe->flags & PAGE_FLAG_DREAM_PLAYER) && g_surf_player_dm) {
-        player_surf = g_surf_player_dm;
-        p_half = (int16_t)(player_surf->w / 2);
-        push_cmd(player_surf, (int16_t)(g_cur_px_hd - p_half), (int16_t)(g_cur_py_hd - p_half), 0, 0u, 0u, 0u, 2u, V2_CMD_FLAG_SHARED);
-    } else {
-        player_surf = g_surf_player_lr;
-        p_half = (int16_t)(player_surf->w / 2);
-        push_cmd(player_surf, (int16_t)(g_cur_px_hd - p_half), (int16_t)(g_cur_py_hd - p_half), 0, 0u, 0u, 0u, 1u, V2_CMD_FLAG_SHARED);
+    /* Layer 5: Shared HD Player Marker (feet-anchored at sub-pixel HD coordinates) */
+    {
+        uint16_t p_slot;
+        int16_t p_ax, p_ay;
+        if ((pe->flags & PAGE_FLAG_DREAM_PLAYER) && g_surf_player_dm) {
+            player_surf = g_surf_player_dm;
+            p_slot = 2u;
+        } else {
+            player_surf = g_surf_player_lr;
+            p_slot = 1u;
+        }
+        p_ax = (int16_t)(player_surf->w / 2);
+        p_ay = (int16_t)(player_surf->h > 4 ? (player_surf->h - 4) : (player_surf->h / 2));
+        push_cmd(player_surf, (int16_t)(g_cur_px_hd - p_ax), (int16_t)(g_cur_py_hd - p_ay), 0, 0u, 0u, 0u, p_slot, V2_CMD_FLAG_SHARED);
     }
 
     if (V2MapBridge.gpu_hd_ready != 0u) {

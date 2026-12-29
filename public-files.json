@@ -1,10 +1,10 @@
 {
-  "version": "v0.5.0",
+  "version": "v0.5.1",
   "files": [
     {
       "path": ".agents/skills/newpal-release/SKILL.md",
-      "bytes": 3753,
-      "sha256": "4751831c30c3ff7d61b5ff5897572a09f78ed4770398709231218292785a93e9"
+      "bytes": 5318,
+      "sha256": "fab3d06d1a75e05f68a86a7d038eb361ffd319371ebcefdae0609ff487416941"
     },
     {
       "path": ".agents/skills/newpal-release/agents/openai.yaml",
@@ -43,8 +43,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 10048,
-      "sha256": "c3982c9c240b789bea0d451c0c503517a1354809339c25baa85530bbe04e14f2"
+      "bytes": 11568,
+      "sha256": "58fc73397dc6d6a1e4c0e1e5b59c327938dd07b52894b3542ed2b0dc76eb3892"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -58,8 +58,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 20933,
-      "sha256": "7255e66ea0cbf8d4578c5f119ba60249d10f052f9886676b161be24806d62f98"
+      "bytes": 22202,
+      "sha256": "c7f63d54c12ff9b9c33c357dd71f58a140805faa231df8c2867de0c5c6a126d2"
     },
     {
       "path": "Resource/np_gu_menu_2_add_v2.png",
@@ -2654,7 +2654,7 @@
     {
       "path": "Resource/np_maps_v2.bin",
       "bytes": 113912,
-      "sha256": "cfb3abc2ff6e3e0a1fff24ac28cb3f9c716a67b4286e531989f81d739fb42a20"
+      "sha256": "1baed27bf0e8dc45174e749e73094c3f0aeb1ddbb6f4ebac62a0dcca3257278b"
     },
     {
       "path": "Resource/np_opt5_off_n.png",
@@ -2763,8 +2763,8 @@
     },
     {
       "path": "baseline.json",
-      "bytes": 89654,
-      "sha256": "3bee92b15e6c7aaee6d4a3917a062dd62c7d3e1fe1cae8f346b2446df2548483"
+      "bytes": 89608,
+      "sha256": "6ae90f90b193e4881ebffb3263bc811657753e532ffc0ab618a0c019e1074b0b"
     },
     {
       "path": "docs/asset-provenance.json",
@@ -2813,8 +2813,8 @@
     },
     {
       "path": "docs/source-modules.json",
-      "bytes": 34678,
-      "sha256": "7578005329c0e830e091f6712f6139f39a47fbbba051f6e54a7bc9815bb0e4af"
+      "bytes": 34823,
+      "sha256": "64a8d3c62b81738f2b35ac13e2d56b6147c97e4335771098b3bf991b966cf8ac"
     },
     {
       "path": "docs/人工参与制图流程.md",
@@ -2833,13 +2833,13 @@
     },
     {
       "path": "docs/功能与状态.md",
-      "bytes": 11665,
-      "sha256": "33de07df08442cdb78d88069509ec3fb4d7ff0e9464f9ba5d6e4c30ec5f78ead"
+      "bytes": 13193,
+      "sha256": "ae45a4cbaa25052d8b8e1fcb0f1bf128812e948aa3d2a5b205abf8840a2b418b"
     },
     {
       "path": "docs/协作包使用.md",
-      "bytes": 1308,
-      "sha256": "a9959a1958bbec70216dd5c8e9794cbc05535fe5e0f491d69a74adeecca2c8e6"
+      "bytes": 1259,
+      "sha256": "31c2f6cba77c2e516db7a9aba8744c67b918ddf39717f9a51017459a469c6165"
     },
     {
       "path": "docs/发布检查.md",
@@ -2848,8 +2848,8 @@
     },
     {
       "path": "docs/发布维护流程.md",
-      "bytes": 1714,
-      "sha256": "a3c03959346436b29e2ef59a207ea119dbe8092ec747e905c59cc2b13e8a0123"
+      "bytes": 3413,
+      "sha256": "802d5f985201288c723cbbdaee416f846eadb275153dbc801aca8a647b71443c"
     },
     {
       "path": "docs/地图制作规范.md",
@@ -2873,8 +2873,8 @@
     },
     {
       "path": "docs/当前状态.json",
-      "bytes": 2051,
-      "sha256": "a6379087b87d4896ac05c8dbc22315f3857673758d4d41510b17340e94225778"
+      "bytes": 2070,
+      "sha256": "5a724d459d28beba03428ab67f87e3f3fedc1571788fcae970631340dfcfdff2"
     },
     {
       "path": "docs/本轮工作记录.md",
@@ -2893,8 +2893,8 @@
     },
     {
       "path": "docs/玩家常见问题.md",
-      "bytes": 4232,
-      "sha256": "f84f4cbbef6012aae02a23e05a2edc0cb93f01cdc39d9bac86cddf64af31f9ac"
+      "bytes": 4352,
+      "sha256": "1b606c536bd214a5cfb2606d5d0260a50d59a16baa0d2be06dba4be4cac05825"
     },
     {
       "path": "docs/知识与模块索引.md",
@@ -2913,8 +2913,8 @@
     },
     {
       "path": "patch/latest.json.gz",
-      "bytes": 455154,
-      "sha256": "27150d6bb02e50353ee5eb30d887d9249538e7d29e37d06bc6d43ae6ff23fe06"
+      "bytes": 475765,
+      "sha256": "a5ef74848a9ad33a1527be2316e81b011e506daadf5c8f1b755a0cffeca4e385"
     },
     {
       "path": "patch/v0.3.0-baseline.json.gz",
@@ -3523,13 +3523,13 @@
     },
     {
       "path": "补丁工作仓库/脚本/gpu_compositor_v1.c",
-      "bytes": 138318,
-      "sha256": "79c9f998316042072e96bf5ad0ba06425021351561619d3b45f805ba311195ba"
+      "bytes": 193450,
+      "sha256": "c401131acbaa73654634b812532c5d169bdde29aa946af244f713d907165df12"
     },
     {
       "path": "补丁工作仓库/脚本/gpu_compositor_v1.py",
-      "bytes": 6170,
-      "sha256": "3048d605c5c08039433f01b2ee7c47880ecb1f50bc16757fa134dfd876d1b5ef"
+      "bytes": 7742,
+      "sha256": "b207eb987d239903af7c093c9576581d45aed91e6717b2965d38d1847b002253"
     },
     {
       "path": "补丁工作仓库/脚本/group_death_v1.py",
@@ -3608,8 +3608,8 @@
     },
     {
       "path": "补丁工作仓库/脚本/map_runtime_v2.c",
-      "bytes": 51531,
-      "sha256": "ae2968d29288bc4e7a64f0bb93816c5d8e958f6b3545700210bef54acc31b24d"
+      "bytes": 51678,
+      "sha256": "0a67b14405e907149065a4b17aef6940bc0129bfce7ca6c3d76ad2ebd7c617cf"
     },
     {
       "path": "补丁工作仓库/脚本/map_test_bridge_v1.py",

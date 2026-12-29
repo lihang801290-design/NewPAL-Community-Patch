@@ -858,9 +858,9 @@
     {
       "module": "map_runtime_v2_c",
       "path": "补丁工作仓库/脚本/map_runtime_v2.c",
-      "sha256": "ae2968d29288bc4e7a64f0bb93816c5d8e958f6b3545700210bef54acc31b24d",
+      "sha256": "0a67b14405e907149065a4b17aef6940bc0129bfce7ca6c3d76ad2ebd7c617cf",
       "imports": [],
-      "entry_policy": "V2 HD 1280x960 data-driven map runtime (64 scenes/page, 128 draw cmds, GPU bridge + 480p SW fallback, RLE save + V1 import)."
+      "entry_policy": "V2 HD 1280x960 data-driven map runtime with anisotropic num_y alignment (64 scenes/page, 128 draw cmds, GPU bridge + 480p SW fallback, RLE save + V1 import)."
     },
     {
       "module": "v2_map_gpu_bridge_h",
@@ -879,26 +879,26 @@
     {
       "module": "gpu_compositor_v1",
       "path": "补丁工作仓库/脚本/gpu_compositor_v1.py",
-      "sha256": "037c9bb3acba49a53d4b495ffacfa9f5cb7cb284ad649f07b4c79bd377d72213",
+      "sha256": "73fbffca4d70ee9c446ff33dd42f43bf9034496bcc4d8d93690a9d70ac0f9353",
       "imports": [
         "flash_v4",
         "gu_batch_v6"
       ],
-      "entry_policy": "Stage-2 GPU compositor builder linking against Stage-1 V2MapBridge."
+      "entry_policy": "Stage-2 GPU compositor builder (39 hooks, incl. 0x005ed12c V1 gate bypass & 0x004ea561 Shilipo 万剑诀)."
     },
     {
       "module": "gpu_compositor_v1_c",
       "path": "补丁工作仓库/脚本/gpu_compositor_v1.c",
-      "sha256": "2bd9089d9c698897dd8f3cc1ac3a759e3c85f09f3be9a703a2a0ed8c298d1b33",
+      "sha256": "e914b48a3a40fa4de04937b28db7818fee9150cb012326698077419de664be8a",
       "imports": [],
-      "entry_policy": "D3D9 GPU 3-layer native sprite compositor, locked Sharp Super-xBR, GPU Alpha DrawSurface, kVanillaAlphaPs night tint, V2 HD map renderer, 5-row menu, and shadow fixes."
+      "entry_policy": "Unified tiered D3D9 GPU compositor: Hybrid6 BG + xBR-lv3 (3x) sprites/bosses/effects (OOM fallback to 2x Sharp v1) + 2x Sharp v1 portraits/HUD/menus, 5-layer Alt+Tab recovery, dirty-stack safe cleanup, menu & cursor fixes."
     },
     {
       "module": "gpu_compositor_shaders_v1_h",
       "path": "补丁工作仓库/脚本/gpu_compositor_shaders_v1.h",
       "sha256": "53b088e049edee7be463df1c134da15c7480a32cfb978689d640edef61944709",
       "imports": [],
-      "entry_policy": "Pre-compiled ps_3_0 / vs_3_0 D3D9 shader bytecode header (Super-xBR, kVanillaAlphaPs, kSurfCopyPs, tint)."
+      "entry_policy": "Pre-compiled ps_3_0 / vs_3_0 D3D9 shader bytecode header (Super-xBR, Hybrid6, xBR-lv3, kVanillaAlphaPs, kSurfCopyPs, tint)."
     },
     {
       "module": "shilipo_wanjianjue_v1",

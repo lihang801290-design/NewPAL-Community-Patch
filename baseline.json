@@ -1,10 +1,10 @@
 {
-  "version": "v0.5.0",
+  "version": "v0.5.1",
   "original_sha256": "1301e72bf46008eb74a0f49ab81d9894ab92d037d63c63d86c906aa067c961dc",
-  "target_sha1": "3735c6baa5c9a0e86d3cc35abb4189a6155a51d8",
-  "target_sha256": "146f0c399d9ed60efe32768f4636e7fc6b97e9e68270c980d3c837010e3592c0",
-  "target_size": 16593920,
-  "delta_sha256": "27150d6bb02e50353ee5eb30d887d9249538e7d29e37d06bc6d43ae6ff23fe06",
+  "target_sha1": "acde50f8fa3c6f8a016d881a31e47dbfab68173e",
+  "target_sha256": "3a005c12e1e443c3d66d2d49727a2e47cfb4aeb9be1380019f3acefd817020c8",
+  "target_size": 16643072,
+  "delta_sha256": "a5ef74848a9ad33a1527be2316e81b011e506daadf5c8f1b755a0cffeca4e385",
   "resources": [
     {
       "path": "Resource/np_gu_menu_2_add_v2.png",
@@ -2598,7 +2598,7 @@
     },
     {
       "path": "Resource/np_maps_v2.bin",
-      "sha256": "cfb3abc2ff6e3e0a1fff24ac28cb3f9c716a67b4286e531989f81d739fb42a20",
+      "sha256": "1baed27bf0e8dc45174e749e73094c3f0aeb1ddbb6f4ebac62a0dcca3257278b",
       "bytes": 113912
     },
     {
@@ -2687,5 +2687,5 @@
       "bytes": 78326
     }
   ],
-  "gameplay_status": "本版三合一候选已通过 8 大类 Unicorn x86-32 离线全链路仿真与 640p 软回退实绘目检（含十里坡成就 6 分支、荷花池回归、42 场景黑蜘蛛森林 GPU 零泄漏压测、七星磐龙柱动态毁柱、无底深渊/神木林/树洞/隐龙窟新图与 53 场景 RLE 存读往返）；完整剧情、50 处迷宫及多硬件环境待进一步实机反馈。"
+  "gameplay_status": "本版已通过 22/22 项 Unicorn x86-32 离线全链路与回归门禁（含零旧 V1 文件干净开图、脏栈失败零崩溃、5 层 Alt+Tab 切屏恢复、统一分级高清管线、Boss/法术大图集回卷、十里坡万剑诀成就校验及 58 场景各向异性对齐）；完整剧情与多硬件环境待进一步实机反馈。"
 }
